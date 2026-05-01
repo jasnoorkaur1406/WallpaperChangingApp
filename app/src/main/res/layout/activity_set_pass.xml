@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".set_pass"
+    android:background="#C5225B6D">
+    <TextView
+        android:id="@+id/mtxt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Set The Password"
+        android:textColor="@color/white"
+        android:textSize="30sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="200dp"
+        android:textStyle="bold|italic"
+        />
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/pass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/mtxt"
+        app:endIconMode="password_toggle"
+        android:layout_margin="20dp">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/p1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Enter The Password"
+            android:background="@color/white"
+            android:textSize="16dp"
+            android:gravity="center"
+            android:textColor="@color/black"
+            android:textColorHint="@color/white"
+            android:textStyle="bold|italic"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/Cpass"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/pass"
+        app:endIconMode="password_toggle"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/p2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Confirm Password"
+            android:background="@color/white"
+            android:textSize="16dp"
+            android:gravity="center"
+            android:textColor="@color/black"
+            android:textColorHint="@color/white"
+            android:textStyle="bold|italic"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/set"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/Cpass"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="10dp"
+        android:text="SET"
+        android:textColor="@color/white"
+        android:background="#063845"/>
+
+
+</RelativeLayout>
